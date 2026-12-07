@@ -1,0 +1,82 @@
+{
+  "products": [
+    {
+      "id": "spidey-mask-backpack",
+      "name": "Spidey Mask Backpack",
+      "category": "Carry",
+      "color": "Scarlet & navy",
+      "price": 499,
+      "image": "media/spidey-pack-800.webp",
+      "alt": "Red and navy Spider-Man backpack with large white mask eyes on a cobalt backdrop",
+      "description": "A pair of bold white mask eyes fills the scarlet front panel. Navy sides frame the black web print and keep the shape easy to spot from across the room.",
+      "note": "Style it with a plain tee so the graphic gets the whole frame.",
+      "listingUrl": "",
+      "revision": 0
+    },
+    {
+      "id": "web-zip-hoodie",
+      "name": "Web Zip Hoodie",
+      "category": "Wear",
+      "color": "Black & silver",
+      "price": 599,
+      "image": "media/web-hoodie-800.webp",
+      "alt": "Black zip hoodie with a silver shoulder web and a red spider chest print on coral",
+      "description": "Silver web lines spread across the shoulders of this black zip-up. A small red spider sits beside the zip, leaving the rest of the front clean.",
+      "note": "Film the shoulder print close up, then pull back to show the full fit.",
+      "listingUrl": "",
+      "revision": 0
+    },
+    {
+      "id": "web-clip-charm",
+      "name": "Web Clip Bag Charm",
+      "category": "Carry",
+      "color": "Midnight & red",
+      "price": 149,
+      "image": "media/mini-charm-800.webp",
+      "alt": "Dark enamel tag with a red spider, red loop and silver key ring on turquoise",
+      "description": "A raised scarlet spider catches the light on a dark enamel tag. The red loop and silver ring give the charm a little movement on a bag zip.",
+      "note": "Clip it to a plain black bag for a small hit of red.",
+      "listingUrl": "",
+      "revision": 0
+    },
+    {
+      "id": "spidey-mask-mug",
+      "name": "Spider-Man Mask Mug",
+      "category": "Desk",
+      "color": "Red & cobalt",
+      "price": 299,
+      "image": "media/spidey-mug-800.webp",
+      "alt": "Red Spider-Man mask mug with bold white eyes and a blue handle on a yellow backdrop",
+      "description": "A red mask wraps around this ceramic mug, with raised-looking web lines and a chunky blue handle. Turn it by the handle and the expression comes into view.",
+      "note": "Place the white eyes toward the camera for a coffee-break close-up.",
+      "listingUrl": "",
+      "revision": 0
+    },
+    {
+      "id": "web-glow-lamp",
+      "name": "Web Glow Desk Lamp",
+      "category": "Desk",
+      "color": "Crimson & midnight",
+      "price": 449,
+      "image": "media/spidey-lamp-800.webp",
+      "alt": "Red web-pattern dome lamp glowing over a midnight-blue base on periwinkle",
+      "description": "Fine black web lines curve around the red dome. A warm glow under the shade picks out the silhouette of the dark blue stem.",
+      "note": "Use it beside a stack of comics for an after-dark shelf shot.",
+      "listingUrl": "",
+      "revision": 0
+    },
+    {
+      "id": "web-zip-pencil-case",
+      "name": "Web Zip Pencil Case",
+      "category": "Carry",
+      "color": "Scarlet & cobalt",
+      "price": 199,
+      "image": "media/web-pouch-800.webp",
+      "alt": "Red double-zip web-pattern pencil case with a blue wrist loop on powder blue",
+      "description": "Raised web lines fan out from the small spider at the centre. Two black zips and a cobalt loop break up the bright red shell.",
+      "note": "Add it to a desk flat lay with the blue loop facing out.",
+      "listingUrl": "",
+      "revision": 0
+    }
+  ]
+}

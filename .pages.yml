@@ -1,0 +1,82 @@
+media:
+  input: media
+  output: media
+  extensions: [jpg, jpeg, png, webp]
+  rename: safe
+
+content:
+  - name: catalog
+    label: Product catalog
+    type: file
+    path: products.json
+    format: json
+    fields:
+      - name: products
+        label: Products
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{name}'
+        fields:
+          - name: name
+            label: Product name
+            type: string
+            required: true
+            options:
+              maxlength: 120
+          - name: price
+            label: Price in rupees
+            type: number
+            required: true
+            options:
+              min: 0
+              max: 99999999.99
+          - name: image
+            label: Product photo
+            type: image
+            required: true
+          - name: alt
+            label: Photo description
+            type: string
+            description: Describe the item so shoppers using a screen reader can picture it.
+            required: true
+            options:
+              maxlength: 300
+          - name: category
+            label: Category
+            type: string
+            required: true
+            options:
+              maxlength: 40
+          - name: color
+            label: Colour
+            type: string
+            options:
+              maxlength: 80
+          - name: description
+            label: Product description
+            type: text
+            required: true
+            options:
+              maxlength: 2000
+          - name: note
+            label: Styling note
+            type: text
+            options:
+              maxlength: 500
+          - name: listingUrl
+            label: Meesho listing link
+            type: string
+            description: Paste the product’s HTTPS Meesho link. Leave this empty for a sample.
+            pattern:
+              regex: '^(?:https://(?:[a-zA-Z0-9-]+\.)*(?:meesho\.com|meesho\.in|msho\.in)(?:[/?#][^\s]*)?)?$'
+              message: Use an HTTPS Meesho link.
+          - name: id
+            label: Permanent product link ID
+            type: string
+            required: true
+            description: For a new product, enter a unique short ID such as web-zip-hoodie. Keep this ID when editing so shared links still work.
+            pattern:
+              regex: '^[a-z0-9][a-z0-9_-]{0,79}$'
+              message: Use up to 80 lowercase letters, numbers, hyphens or underscores. Start with a letter or number.
